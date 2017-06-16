@@ -18,7 +18,7 @@
 
 [LvViewHolder.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvViewHolder.java) - 简化 ListView，GridView 的ViewHolder [blog地址](http://blog.csdn.net/lv_fq/article/details/51913515)
 
-[LvSpUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvSpUtil.java) - SharedPreference工具类。保存 List 相关操作[戳这里](https://github.com/lvfaqiang/AndroidUtils/wiki/SpUtil-利用Gson-实现本地存储)
+[LvSpUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvSpUtil.java) - SharedPreference工具类。保存对象，集合等相关操作[戳这里](https://github.com/lvfaqiang/AndroidUtils/wiki/SpUtil-利用Gson-实现本地存储)
 
     用法：
     在 app 的 build 文件中加入 gson 包依赖， 
