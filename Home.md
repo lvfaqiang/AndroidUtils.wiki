@@ -29,3 +29,10 @@
 [LvDialogUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDialogUtil.java) - 创建 Dialog 工具类
 
 [LvBottomPopwin.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvBottomPopwin.java) - 底部弹出框工具类
+
+[LvAppManager.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvAppManager.java) - 项目中的 Activity 管理类
+
+    在BaseActivity 中使用:
+        onCreate() 中添加： LvAppManager.getAppManager().addActivity(this);
+        onDestroy()中添加： LvAppManager.getAppManager().finishActivity(this);
+    可通过调用 LvAppManager.getAppManager().getActivityStack（）获取保存当前所有 Activity 的栈。
