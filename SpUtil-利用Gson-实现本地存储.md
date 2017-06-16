@@ -1,22 +1,22 @@
+### 使用的时候要在 app 的 build 文件中引入 gson 包。
 
     import java.lang.reflect.Type;  // Type 类型。
 
-    public class SpUtil extends LvSpUtil {
-        public static void setObject(Context context, String key, Object o) {
-            Gson go = new Gson();
-            String str = go.toJson(o);
-            SpUtil.setString(context, key, str);
-        }
+    public static void setObject(Context context, String key, Object o) {
+        Gson go = new Gson();
+        String str = go.toJson(o);
+        SpUtil.setString(context, key, str);
+    }
 
-        public static Object getObject(Context context, String key, Class clazz) {
-            Object o = null;
-            String str = SpUtils.getString(context, key, "");
-            if (!TextUtils.isEmpty(str)) {
-                Gson go = new Gson();
-                o = go.fromJson(str, clazz);
-            }
-            return o;
+    public static Object getObject(Context context, String key, Class clazz) {
+        Object o = null;
+        String str = SpUtils.getString(context, key, "");
+        if (!TextUtils.isEmpty(str)) {
+            Gson go = new Gson();
+            o = go.fromJson(str, clazz);
         }
+        return o;
+    }
 
         public static Object getObject(Context context, String key, Type type) {
             Object o = null;
