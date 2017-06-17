@@ -28,9 +28,22 @@
 [LvLog.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvLog.java) - 打印 Log 工具类
 
     用法： 在 Application 中调用 LvLog.init(String tag，boolean isOpen)方法进行初始化。
-[LvDialogUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDialogUtil.java) - 创建 Dialog 工具类
+[LvDialogUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDialogUtil.java) - 创建 Dialog 工具类。用法：
 
-[LvBottomPopwin.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvBottomPopwin.java) - 底部弹出框工具类
+    View view = LayoutInflater.from(context).inflate(layoutId , null);
+    Dialog dialog = LvDialogUtil.createDialog(context ,view ,0.8f);
+    // ... 实例化操作  TextView tv = LvV.find(view , id);
+    dialog.show();
+
+[LvBottomPopwin.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvBottomPopwin.java) - 底部弹出框工具类。用法：
+
+    BasePopwin popupWindow = new BasePopwin(context, R.layout.layout_bottom_bank);
+    View view = popupWindow.getContentView();
+
+    //... 实例化相关操作 TextView tv = LvV.find(view , id);
+
+    popupWindow.setCancelable(true);
+    popupWindow.show();
 
 [LvAppManager.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvAppManager.java) - 项目中的 Activity 管理类
 
