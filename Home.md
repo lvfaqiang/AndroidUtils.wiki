@@ -11,8 +11,14 @@
 
     compile 'com.github.lvfaqiang:AndroidUtils:VERSION_CODE'
 用[这里](https://github.com/lvfaqiang/AndroidUtils/releases)的真实版本替换 `VERSION_CODE`
+
+### 在Application中初始化调用 LvUtils.init(Context)...; 可根据需要在后面继续 .xxx（）进行其他初始化。
+
 ## 功能清单
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
+    dip2px(float);
+    px2dip(float);
+    getStatusBarHeight();
 
 [LvV.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvV.java) - 简化 findViewById 方法。
     find(Activity, id);
@@ -24,12 +30,16 @@
 
     用法：
     在 app 的 build 文件中加入 gson 包依赖， 
-    在 Application 中 调用 init(String spName) 方法。
+    在 Application 中 调用 LvUtils.init(Context).initSp(String spName) 方法。
 [LvToastUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvToastUtil.java) - Toast 工具类
 
 [LvLog.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvLog.java) - 打印 Log 工具类
 
-    用法： 在 Application 中调用 LvLog.init(String tag，boolean isOpen)方法进行初始化。
+    用法： 在 Application 中调用 LvUtils.init(Context).initLog(String tag，boolean isOpen)方法进行初始化。
+    LvLog.i("");
+    LvLog.d("");
+    LvLog.e("");
+    ...
 [LvDialogUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDialogUtil.java) - 创建 Dialog 工具类。用法：
 
     View view = LayoutInflater.from(context).inflate(layoutId , null);
@@ -63,5 +73,5 @@
 
 [LvScreenUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvScreenUtil.java) - 获取屏幕尺寸工具类
 
-    getScreenWidth(Context)
-    getScreenHeight(Context)
+    getScreenWidth()
+    getScreenHeight()
