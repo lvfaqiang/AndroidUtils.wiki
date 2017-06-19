@@ -50,7 +50,7 @@
 
 [LvBottomPopwin.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvBottomPopwin.java) - 底部弹出框工具类。用法：
 
-    BasePopwin popupWindow = new BasePopwin(context, R.layout.layout_bottom_bank);
+    BasePopwin popupWindow = new BasePopwin(context, layoutId);
     View view = popupWindow.getContentView();
 
     //... 实例化相关操作 TextView tv = LvV.find(view , id);
