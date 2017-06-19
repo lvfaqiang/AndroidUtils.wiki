@@ -21,6 +21,7 @@
     getStatusBarHeight();
 
 [LvV.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvV.java) - 简化 findViewById 方法。
+
     find(Activity, id);
     find(View , id);
 
