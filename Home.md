@@ -15,6 +15,8 @@
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
 
 [LvV.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvV.java) - 简化 findViewById 方法。
+    find(Activity, id);
+    find(View , id);
 
 [LvViewHolder.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvViewHolder.java) - 简化 ListView，GridView 的ViewHolder [blog地址](http://blog.csdn.net/lv_fq/article/details/51913515)
 
@@ -51,3 +53,15 @@
         onCreate() 中添加： LvAppManager.getAppManager().addActivity(this);
         onDestroy()中添加： LvAppManager.getAppManager().finishActivity(this);
     可通过调用 LvAppManager.getAppManager().getActivityStack（）获取保存当前所有 Activity 的栈。
+    退出应用 
+        AppExit(Context);
+
+[LvEmptyUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvEmptyUtil.java) - 对象空判断工具类。
+
+    isEmpty(Object)
+    isNotEmpty(Object)
+
+[LvScreenUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvScreenUtil.java) - 获取屏幕尺寸工具类
+
+    getScreenWidth(Context)
+    getScreenHeight(Context)
