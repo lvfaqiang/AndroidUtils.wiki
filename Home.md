@@ -97,3 +97,8 @@
 
     getScreenWidth()
     getScreenHeight()
+
+[LvNumberUtil](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvNumberUtil.java) - 数学相关工具类
+
+    maxKeepTwoDecimalPlaces(double); - 最多保留两位小数
+    keepTwoDecimalPlaces(double); - 始终保留两位小数
