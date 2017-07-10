@@ -102,3 +102,11 @@
 
     maxKeepTwoDecimalPlaces(double); - 最多保留两位小数
     keepTwoDecimalPlaces(double); - 始终保留两位小数
+
+[LvDateUtil](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDateUtil.java) - 日期工具类
+
+    dayForWeek(long) - 根据时间戳判断 星期几
+    num_format(long , String) - 时间戳转换相应格式日期
+    birthDayToAge(String , String) - 根据生日获取年龄， param1：生日 ，param2:生日格式
+    getTimes(long , String) - 设置时间(今天直接显示时间 HH:mm ， 昨天 ， 前天，yyyy[分隔符]MM[分隔符]dd）param2 为分隔符
+    getPublishTime(long) - 获取发表时间（刚刚，xx分钟前，xx小时前 ，xx天前）
