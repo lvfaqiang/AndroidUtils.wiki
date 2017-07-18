@@ -14,6 +14,16 @@
 
 ### 在Application中初始化调用 LvUtils.init(Context)...; 可根据需要在后面继续 .xxx（）进行其他初始化。
 
+#### Library 中添加了 multidex 依赖，用于方法超过64k分包。用法：
+
+    // 在Application 中贴入当前代码
+    @Override
+    protected void attachBaseContext(Context base) {
+        super.attachBaseContext(base);
+        MultiDex.install(this);
+    }
+
+
 ## 功能清单
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
     dip2px(float);
@@ -110,3 +120,8 @@
     birthDayToAge(String , String) - 根据生日获取年龄， param1：生日 ，param2:生日格式
     getTimes(long , String) - 设置时间(今天直接显示时间 HH:mm ， 昨天 ， 前天，yyyy[分隔符]MM[分隔符]dd）param2 为分隔符
     getPublishTime(long) - 获取发表时间（刚刚，xx分钟前，xx小时前 ，xx天前）
+
+[LvAndroidUtil](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvAndroidUtil.java) - Android工具类
+
+    getAndroidId() - 获取当前设备唯一标识
+    getVersionName() - 获取当前应用版本号
