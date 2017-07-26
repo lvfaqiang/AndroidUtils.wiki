@@ -65,6 +65,10 @@
 
 [LvToastUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvToastUtil.java) - Toast 工具类
 
+    showToast - 显示Toast
+    cancel - 取消Toast
+    getToast - 获取Toast
+
 [LvLog.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvLog.java) - 打印 Log 工具类
 
     用法： 在 Application 中调用 LvUtils.init(Context).initLog(String tag，boolean isOpen)方法进行初始化。
@@ -125,3 +129,8 @@
 
     getAndroidId() - 获取当前设备唯一标识
     getVersionName() - 获取当前应用版本号
+
+[LvKeyBoardUtil](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvKeyBoardUtil.java) - 键盘控制类
+
+    showKeyBoard - 显示软键盘
+    hideKeyBoard - 隐藏软键盘
