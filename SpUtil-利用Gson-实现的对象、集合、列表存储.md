@@ -20,6 +20,7 @@ eg:
     取：
     LvSpUtil.getT("key", new TypeToken<List<String>>(){}); // 方式1
     
-    LvSpUtil.getList("key" , String.class);// 方式2, 当前方法只适用获取 List<T> 类型。
+    LvSpUtil.getList("key" , String.class);// 方式2, 当前方法只适用获取 List<T> 类型(不宜有集合类型参数)
+    注意： getList 方法可能会因为 Gson 版本差异而抛出异常，所以如果此方法出现异常，则使用 方式1 进行调用。
 
 至于 LvSpUtil 中的其他基本数据类型存储,就直接调用相关方法，这里不多做介绍。
