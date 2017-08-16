@@ -106,6 +106,8 @@
 
     isEmpty(Object)
     isNotEmpty(Object)
+    isEmptys(Object... )
+    isNotEmptys(Object...)
 
 [LvScreenUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvScreenUtil.java) - 获取屏幕尺寸工具类
 
@@ -129,6 +131,7 @@
 
     getAndroidId() - 获取当前设备唯一标识
     getVersionName() - 获取当前应用版本号
+    compareVersion(String ,String) - 对比两个版本号的大小
 
 [LvKeyBoardUtil](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvKeyBoardUtil.java) - 键盘控制类
 
