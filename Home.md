@@ -24,7 +24,9 @@
     }
 
 ## 资源文件清单(values)
-[dimens.xml](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/res/values/dimens.xml) 内容包括： 1-100dp , 1-30sp , 1-100px
+[dimens.xml](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/res/values/dimens.xml) - 尺寸单位
+
+    1-100dp , 1-30sp , 1-100px
 ## 功能清单
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
 
