@@ -26,6 +26,7 @@
 
 ## 功能清单
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
+
     dip2px(float);
     px2dip(float);
     getStatusBarHeight();
@@ -34,6 +35,7 @@
 
     find(Activity, id);
     find(View , id);
+    find(Dialog , id);
 
 [LvViewHolder.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvViewHolder.java) - 简化 ListView，GridView 的ViewHolder [blog地址](http://blog.csdn.net/lv_fq/article/details/51913515)
 
@@ -100,7 +102,7 @@
         onDestroy()中添加： LvAppManager.getAppManager().finishActivity(this);
     可通过调用 LvAppManager.getAppManager().getActivityStack（）获取保存当前所有 Activity 的栈。
     退出应用 
-        AppExit(Context);
+        AppExit(); - 直接 kill 掉
 
 [LvEmptyUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvEmptyUtil.java) - 对象空判断工具类。
 
@@ -137,3 +139,13 @@
 
     showKeyBoard - 显示软键盘
     hideKeyBoard - 隐藏软键盘
+
+[LvDownloadDialog](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDownloadDialog.java) - 版本更新提示
+
+    用法： 
+    LvDownloadDialog dialog = new LvDownloadDialog(Context,downloadUrl);
+    dialog.show();
+    
+    setApkName(String) - 设置下载的 apk 民称， 默认为 [当前系统时间戳].apk
+    setScale(float) - 设置提示框宽度比 ，默认 0.75
+    setMustUpdate(boolean) - 设置是否强制更新 ， 默认 false
