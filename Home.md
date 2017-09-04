@@ -42,7 +42,7 @@
 
 [LvViewHolder.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvViewHolder.java) - 简化 ListView，GridView 的ViewHolder [blog地址](http://blog.csdn.net/lv_fq/article/details/51913515)
 
-[LvSpUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvSpUtil.java) - SharedPreference工具类。保存对象，集合等相关操作介绍[戳这里](https://github.com/lvfaqiang/AndroidUtils/wiki/SpUtil-利用Gson-实现的对象、集合、列表存储)
+[LvSpUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvSpUtil.java) - SharedPreference工具类。保存对象，集合等相关操作介绍[戳这里](https://github.com/lvfaqiang/AndroidUtils/wiki/SpUtil-%E7%BB%93%E5%90%88-Gson-%E5%AE%9E%E7%8E%B0%E5%AF%B9%E8%B1%A1%E3%80%81%E9%9B%86%E5%90%88%E3%80%81%E5%88%97%E8%A1%A8%E5%AD%98%E5%82%A8)
 
     用法：
     在 Application 中 调用 LvUtils.init(Context).initSp(String spName) 方法。
