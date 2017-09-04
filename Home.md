@@ -45,7 +45,6 @@
 [LvSpUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvSpUtil.java) - SharedPreference工具类。保存对象，集合等相关操作介绍[戳这里](https://github.com/lvfaqiang/AndroidUtils/wiki/SpUtil-利用Gson-实现的对象、集合、列表存储)
 
     用法：
-    在 app 的 build 文件中加入 gson 包依赖， 
     在 Application 中 调用 LvUtils.init(Context).initSp(String spName) 方法。
     initSp
     
@@ -54,16 +53,12 @@
     setBoolean
     setString
     setFloat
-    setList
-    setT
     
     getInt
     getLong
     getBoolean
     getString
     getFloat
-    getList
-    getT
     
     clear
     remove
