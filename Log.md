@@ -1,12 +1,13 @@
 ### **2017/09/04**:<br/>
 LvSpUtil - 取消对 Gson 包的依赖，独立出配合 Gson 实现对象、集合的存储。
-
+LvV      - 新增 click(View.OnClickListener , View...) 批量设置监听方法。
 LvEmptyUtil：
 
     isEmpty     ->  isNull
     isNotEmpty  ->  isNotNull
     isEmptys    ->  isNulls
     isNotEmptys ->  isNotNulls
+
 ### **2017/08/31**:<br/>
 LvDownloadDialog - 新增版本更新弹框
 
