@@ -34,11 +34,12 @@
     px2dip(float);
     getStatusBarHeight();
 
-[LvV.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvV.java) - 简化 findViewById 方法。
+[LvV.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvV.java) - 简化 View 实例化相关方法。
 
-    find(Activity, id);
-    find(View , id);
-    find(Dialog , id);
+    find(Activity, id);           - findViewById（）
+    find(View , id);              - findViewById（）
+    find(Dialog , id);            - findViewById（）
+    click(ClickListener, View...) - view.setOnClickListener()
 
 [LvViewHolder.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvViewHolder.java) - 简化 ListView，GridView 的ViewHolder [blog地址](http://blog.csdn.net/lv_fq/article/details/51913515)
 
