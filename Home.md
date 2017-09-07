@@ -105,10 +105,10 @@
 
 [LvEmptyUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvEmptyUtil.java) - 对象空判断工具类。
 
-    isEmpty(Object)
-    isNotEmpty(Object)
-    isEmptys(Object... )
-    isNotEmptys(Object...)
+    isNull(Object)
+    isNotNull(Object)
+    isNulls(Object... )
+    isNotNulls(Object...)
 
 [LvScreenUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvScreenUtil.java) - 获取屏幕尺寸工具类
 
