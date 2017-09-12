@@ -1,3 +1,7 @@
+### **2017/09/12**:<br/>
+LvAndroidUtil - 新增 installApk 方法。
+
+LvAppManager - 调整 AppExit 方法，新增控制是否调用 killProcess 参数。
 ### **2017/09/04**:<br/>
 LvSpUtil - 取消对 Gson 包的依赖，独立出配合 Gson 实现对象、集合的存储。
 
