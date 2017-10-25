@@ -1,17 +1,3 @@
-## 如何使用它？
-先在 build.gradle(Project:XXXX) 的 repositories 添加:
-
-    allprojects {
-		repositories {
-			...
-			maven { url "https://jitpack.io" }
-		}
-	}
-然后在 build.gradle(Module:app) 的 dependencies 添加:
-
-    compile 'com.github.lvfaqiang:AndroidUtils:VERSION_CODE'
-用[这里](https://github.com/lvfaqiang/AndroidUtils/releases)的真实版本替换 `VERSION_CODE`
-
 ### 在Application中初始化调用 LvUtils.init(Context)...; 可根据需要在后面继续 .xxx（）进行其他初始化。
 
 #### Library 中添加了 multidex 依赖，用于方法超过64k分包。用法：
@@ -26,7 +12,7 @@
 ## 资源文件清单(values)
 [dimens.xml](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/res/values/dimens.xml) - 尺寸单位
 
-    1-100dp , 1-30sp , 1-100px
+    1-375dp , 1-50sp , 1-375px
 ## 功能清单
 [LvDPUtil.java](https://github.com/lvfaqiang/AndroidUtils/blob/master/library/src/main/java/com/lvfq/library/utils/LvDPUtil.java) - 根据屏幕分辨率像素和 dp 互转，获取顶部状态栏高度
 
