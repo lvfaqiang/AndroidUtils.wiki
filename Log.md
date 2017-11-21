@@ -1,3 +1,16 @@
+### **2017/11/21**:
+### 更新版本为 2.0
+
+AndroidUtil 
+
+    新增 callPhoneAuto ， callPhone 等拨打电话方法
+    新增 getAppIcon 获取当前应用图标 Id 
+    新增 getAppName 获取当前应用名称
+
+V  - 新增 showPassEdit 是否显示明文密码方法
+
+StringUtil - 新增类，字符串常用处理方法。
+EncodeUtil - 新增类 ， 常用字符的加密，编码。
 ### **2017/09/12**:<br/>
 LvAndroidUtil - 新增 installApk 方法。
 
