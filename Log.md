@@ -10,6 +10,7 @@ AndroidUtil
 V  - 新增 showPassEdit 是否显示明文密码方法
 
 StringUtil - 新增类，字符串常用处理方法。
+
 EncodeUtil - 新增类 ， 常用字符的加密，编码。
 ### **2017/09/12**:<br/>
 LvAndroidUtil - 新增 installApk 方法。
